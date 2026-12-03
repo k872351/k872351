@@ -35,7 +35,6 @@
 | :--- | :---: | :--- |
 | [**xedr**](https://github.com/k872351/xedr) | Python | 一款轻小型 EDR，主机侧检测与响应 · ★34 · Fork 5 |
 | [**Malwaretool**](https://github.com/k872351/Malwaretool) | Go | 轻小型恶意程序动态行为分析工具 · ★3 |
-| [**ZhongDuanCaiJi**](https://github.com/k872351/ZhongDuanCaiJi) | Go · YARA | 终端应急响应分析平台，采集、分析与检测一体化 |
 
 ## 正在做
 
